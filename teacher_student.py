@@ -1,5 +1,5 @@
-import teacher_fuc
-import student_fuc
+import function.teacher_fuc as teacher_fuc
+import function.student_fuc as student_fuc
 while True:
     print(" ===== Menu =====")
     print(" 1. Teacher management")
@@ -15,11 +15,11 @@ while True:
             sub_choice = int(input(" Enter your choice : "))
             match sub_choice:
                 case 1:
-                    teacher_fuc.add_teacher
+                    teacher_fuc.add_teacher()
                 case 2:
-                    teacher_fuc.show_teacher
+                    teacher_fuc.show_teacher()
                 case 3:
-                    teacher_fuc.search_student
+                    teacher_fuc.search_teacher()
         case 2:
             print(" ===== student management =====")
             print(" 1. Add student ")
@@ -28,11 +28,11 @@ while True:
             sub2_choice = int(input(" Enter your choice : "))
             match sub2_choice:
                 case 1: 
-                    student_fuc.add_student
+                    student_fuc.add_student()
                 case 2:
-                    student_fuc.show_student
+                    student_fuc.show_student()
                 case 3:
-                    student_fuc.search_student
+                    student_fuc.search_student()
         case 3:
             print(" Thank you for using ")
             break

@@ -5,7 +5,7 @@ def add_teacher():
     t_exp = int(input(" Enter teacher's experience in year : "))
     t_subj = input(" Enter teacher's subject : ")
 
-    file = open(" teacher.txt","a")
+    file = open("teacher.txt","a")
 
     file.write(f"Teacher ID : {t_id} \n")
     file.write(f"Teacher name : {t_name} \n")
@@ -21,11 +21,12 @@ def show_teacher():
     print(data)
     file.close()
 
-def search_student():
+def search_teacher():
     file = open("teacher.txt", "r")
     data = file.read()
-    t_search = int(input(" Enter teacher ID to search : "))
+    t_search = input(" Enter teacher ID to search : ")
     if t_search in data:
         print(" Teacher found !")
     else:
         print(" no teacher has been found ")
+    file.close()

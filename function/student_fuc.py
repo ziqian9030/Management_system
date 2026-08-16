@@ -11,17 +11,18 @@ def add_student():
 
 def show_student():
     file = open("student.txt", "r")
-    data = file.read
+    data = file.read()
     print(data)
-    file.close
+    file.close()
 
 
 def search_student():
     file = open("student.txt", "r")
-    data = file.read
-    st_search = int(input(" Enter student Id to search : "))
+    data = file.read()
+    st_search = input(" Enter student Id to search : ")
     if st_search in data:
         print(" Student has been found !")
     else:
         print(" No students has been found ")
+    file.close()
         
