@@ -34,7 +34,7 @@ def search_teacher():
 def update_teacher():
     teacher = input(" Enter teacher name : ")
     file = open("teacher.txt", "r")
-    lines = file.readline("teacher.txt")
+    lines = file.readlines()
     file.close()
 
     found = False
@@ -58,7 +58,7 @@ def update_teacher():
             break
         i = i + 5
     if found == True:
-        file.open("teacher.txt","w")
+        file = open("teacher.txt","w")
         file.writelines(lines)
         file.close()
         print("Teacher has been upadated !")
