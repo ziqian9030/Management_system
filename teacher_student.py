@@ -14,6 +14,7 @@ if login.login():
                 print(" 1. Add teacher ")
                 print(" 2. Show teacher ")
                 print(" 3. Search teacher ")
+                print(" 4. Update teacher")
                 sub_choice = int(input(" Enter your choice : "))
                 match sub_choice:
                     case 1:
@@ -22,6 +23,8 @@ if login.login():
                         teacher_fuc.show_teacher()
                     case 3:
                         teacher_fuc.search_teacher()
+                    case 4:
+                        teacher_fuc.update_teacher()
             case 2:
                 print(" ===== student management =====")
                 print(" 1. Add student ")

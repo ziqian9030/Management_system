@@ -1,0 +1,10 @@
+Teacher ID : 100 
+Teacher name : z 
+Teacher age : 14 
+Teacher experience : 2 
+Teacher teaching subject : m 
+Teacher ID : 100 
+Teacher name : wx 
+Teacher age : 123 
+Teacher experience : 3 
+Teacher teaching subject : gg 

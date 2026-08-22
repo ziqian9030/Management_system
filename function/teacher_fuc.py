@@ -30,3 +30,37 @@ def search_teacher():
     else:
         print(" no teacher has been found ")
     file.close()
+
+def update_teacher():
+    teacher = input(" Enter teacher name : ")
+    file = open("teacher.txt", "r")
+    lines = file.readline("teacher.txt")
+    file.close()
+
+    found = False
+
+    i = 1
+    while i < len(lines):
+        line =lines[i]
+        if teacher in line:
+            found = True
+            new_id = int(input(" Enter new ID : "))
+            new_name = input(" Enter new name : ")
+            new_age = int(input(" Enter new age : "))
+            new_exp = int(input("Enter new experience in teaching : "))
+            new_subject = input(" Enter new teaching subject ")
+
+            lines[i-1] = f" Teacher ID = {new_id}"
+            lines[i] = f" Teacher name = {new_name}"
+            lines[i+1] = f" Teacher age = {new_age}"
+            lines[i+2] = f" Teacher experience = {new_exp}"
+            lines[i+3] = f" Teacher subject = {new_subject}"
+            break
+        i = i + 5
+    if found == True:
+        file.open("teacher.txt","w")
+        file.writelines(lines)
+        file.close()
+        print("Teacher has been upadated !")
+    else:
+        print("no teacher has been found !")
