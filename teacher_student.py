@@ -1,10 +1,8 @@
 import function.teacher_fuc as teacher_fuc
 import function.student_fuc as student_fuc
 import Auth.login_in as login 
-
 if login.login():
     while True:
-    # while True:   
         print(" ===== Menu =====")
         print(" 1. Teacher management")
         print(" 2. Student management")
@@ -29,6 +27,7 @@ if login.login():
                 print(" 1. Add student ")
                 print(" 2. Show student ")
                 print(" 3. Search student ")
+                print(" 4. upadate student ")
                 sub2_choice = int(input(" Enter your choice : "))
                 match sub2_choice:
                     case 1: 
@@ -37,6 +36,9 @@ if login.login():
                         student_fuc.show_student()
                     case 3:
                         student_fuc.search_student()
+                    case 4:
+                        student_fuc.update_student()
+
             case 3:
                 print(" Thank you for using ")
                 break

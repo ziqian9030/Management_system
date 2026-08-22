@@ -7,14 +7,13 @@ def login ():
                 password = input(" Enter user password : ")
                 if password == "67":
                     print(" Loged in !")
-                    break
+                    return True
                 else:
                     print(" Wrong password")
-                    break
+                    return False
             else:
                 print(" Wrong user name ")
-                return False
-                
+                return False              
         
 
     
