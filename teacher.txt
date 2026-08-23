@@ -1,6 +1,5 @@
-Teacher ID : 100 
-Teacher name : z 
-Teacher age : 14 
-Teacher experience : 2 
-Teacher teaching subject : m 
- Teacher ID = 123 Teacher name = wsdd Teacher age = 123 Teacher experience = 1 Teacher subject = a
+Teacher ID : 444 
+Teacher name : jason 
+Teacher age : 12 
+Teacher experience : 1 
+Teacher teaching subject : a 

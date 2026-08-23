@@ -54,3 +54,28 @@ def update_student():
         # break
     else:
         print(" student not found ")
+
+def delete_student():
+    file = open("student.txt","r")
+    del_student = input(" Enter the student name to delete : ")
+    lines = file.readlines()
+    file.close()
+    found = False
+    new_lines = []
+    i = 1
+    while i < len(lines):
+        line = lines[i]
+        if del_student in line:
+            found = True
+        else:
+            new_lines.append(lines[i])
+            new_lines.append(lines[i-1])
+            new_lines.append(lines[i+1])
+        i = i+3
+    if found == True:
+        file = open("student.txt","w")
+        file.writelines(new_lines)
+        file.close()
+        print(" Student has been delete")
+    else:
+        print(" no student has been found ")

@@ -64,3 +64,31 @@ def update_teacher():
         print("Teacher has been upadated !")
     else:
         print("no teacher has been found !")
+
+def delete_teacher():
+    del_teacher = input(" Enter teacher name to delete : ")
+    file = open("teacher.txt","r")
+    lines = file.readlines()
+    file.close()
+    i = 1
+    new_lines =[]
+    found = False
+
+    while i < len(lines):
+        line = lines[i]
+        if del_teacher in line:
+            found = True
+        else:
+            new_lines.append(lines[i-1])
+            new_lines.append(lines[i])
+            new_lines.append(lines[i+1])
+            new_lines.append(lines[i+2])
+            new_lines.append(lines[i+3])
+        i = i+5
+    if found == True:
+        file = open("teacher.txt","w")
+        file.writelines(new_lines)
+        file.close()
+        print("The teacher has been deleted ")
+    else:
+        print(" No teacher has been found ")
